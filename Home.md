@@ -1,3 +1,3 @@
-Welcome to the pecan wiki!
+Welcome to the LEAN / WECAN wiki!
 
-If there is something there you feel you can tackle, please Write the Docs.
+If there is something there you feel you can tackle, please wWrite the docs.
