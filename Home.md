@@ -1,3 +1,3 @@
-Welcome to the LEAN / WECAN wiki!
+Welcome to the WECAN.js wiki!
 
-If there is something there you feel you can tackle, please wWrite the docs.
+If there is something there you feel you can tackle, please write the docs.
